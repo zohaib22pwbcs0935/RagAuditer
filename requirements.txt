@@ -1,0 +1,12 @@
+langchain-huggingface
+langchain-community
+sentence-transformers
+chromadb
+streamlit
+python-dotenv
+pypdf
+pymongo
+huggingface_hub
+fastapi
+uvicorn
+faiss-cpu
